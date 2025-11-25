@@ -1,0 +1,9 @@
+.git
+.gitignore
+venv
+.venv
+.vscode
+_whaler
+typeshed
+.human_lambdas
+.env
